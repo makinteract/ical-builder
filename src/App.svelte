@@ -101,7 +101,7 @@
 <main class="container-fluid px-5 mt-5">
   <div class="row">
     <div class="col-12">
-      <h1 class="text-center mb-4">iCal 📅 Builder</h1>
+      <h1 class="text-center mb-4">📅 iCal Builder</h1>
 
       <div class="text-center mb-3">
         <p class="text-muted">
