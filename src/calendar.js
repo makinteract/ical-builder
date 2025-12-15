@@ -5,7 +5,6 @@ import { DateTime } from 'luxon';
 export function parseYamlEvents(fileContents) {
   // parse YAML
   const data = yaml.load(fileContents);
-  console.log('Parsed YAML data:', data);
 
   // @ts-ignore
   data.events = data.events.map((event) => {

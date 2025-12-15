@@ -49,7 +49,7 @@
         const fileContents = e.target.result;
         const parsedData = parseYamlEvents(fileContents);
         const calendar = createICal(
-          parsedData.name || 'Calendar',
+          parsedData.calendarName || 'Calendar',
           parsedData.events
         );
         isValidYaml = true;
