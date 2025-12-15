@@ -1,6 +1,6 @@
 <script>
-  import { parse } from 'svelte/compiler';
   import { parseYamlEvents, createICal } from './calendar.js';
+
   let fileName = '';
   let errorMessage = '';
   let dragOver = false;
@@ -90,7 +90,7 @@
 
   function downloadTemplate() {
     const link = document.createElement('a');
-    link.href = '/src/assets/demo.yaml';
+    link.href = '/demo.yaml';
     link.download = 'demo.yaml';
     document.body.appendChild(link);
     link.click();

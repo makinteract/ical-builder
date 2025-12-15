@@ -7,7 +7,9 @@ export function parseYamlEvents(fileContents) {
   const data = yaml.load(fileContents);
   console.log('Parsed YAML data:', data);
 
+  // @ts-ignore
   data.events = data.events.map((event) => {
+    // @ts-ignore
     const tz = event.timezone || data.timezone || 'AoE';
 
     return {
